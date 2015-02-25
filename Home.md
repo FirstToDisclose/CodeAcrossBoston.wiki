@@ -4,6 +4,7 @@
 ## Code for America Innovation Projects
 * Source of potential additional inventions and other innovations intended to be broadly discoverable and re-usable as open source.  These can be shared through this service as part of am example "Trusted-Partner" pipeline of appropriate inventions and other innovations desired and intended to be widely shared and not subject to later patent or other proprietary onerous IP terms:
 * http://www.codeforamerica.org/geeks/civicissues
+* CSV File at: https://docs.google.com/a/civics.com/spreadsheets/d/1lwv7jsdromC6fb88DYD0Gcns40Y9PVYOhUlq_C68cD0/edit#gid=921930961 
 
 ----
 # Other links 
