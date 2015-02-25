@@ -22,3 +22,8 @@ The following link list parking lot is for followup, consideration, etc:
 * https://pypi.python.org/pypi/django-googleauth/2.0
 * "Simplified OAuth + OpenID Connect for authentication via Google."  Yeah!
 * Maybe hook this up with CfA API to auto populate appropriate project into our idea sharing service based on an agreed check box by submitter or manager approval, etc. 
+
+## Reusable Frameworks for Hackathons (and for the Happy Life?)
+* https://github.com/ahinz/django-hackathon
+* Adam Hinz rocked this together working with the "Disclosers" team and refined it as a reusable service to get a faster start at future Hackathons.  Seems to have vaster potential as basis for the guts of scalable virtual organizations of the imminent future.
+* And... forked to HD at MIT for more use and trying it out: https://github.com/HumanDynamics/django-hackathon
