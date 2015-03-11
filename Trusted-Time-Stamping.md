@@ -26,27 +26,3 @@ http://tools.ietf.org/html/rfc3161
 
 https://www.ietf.org/rfc/rfc3628.txt
 https://www.ietf.org/rfc/rfc3628.txt
-
-Issues · FirstToDisclose/CodeAcrossBoston
-https://github.com/FirstToDisclose/CodeAcrossBoston/issues?q=is%3Aissue+is%3Aopen
-
-Team Admin | OpenCollab Slack
-https://opencollab.slack.com/admin
-
-CodeAcrossBoston/README.md at 4d9cc5230c892c1c0b2f19a4a0da6a705788d9f5 · FirstToDisclose/CodeAcrossBoston
-https://github.com/FirstToDisclose/CodeAcrossBoston/blob/4d9cc5230c892c1c0b2f19a4a0da6a705788d9f5/README.md
-
-About the WTFPL
-http://www.wtfpl.net/about/
-
-CC0
-http://creativecommons.org/choose/zero/
-
-Hacker News
-https://news.ycombinator.com/
-
-Literally - Definition and More from the Free Merriam-Webster Dictionary
-http://www.merriam-webster.com/dictionary/literally
-
-Create New Page · FirstToDisclose/CodeAcrossBoston Wiki
-https://github.com/FirstToDisclose/CodeAcrossBoston/wiki/_new
