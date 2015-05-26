@@ -1,3 +1,5 @@
+# Patent Search Context
+
 The following overview of patent classification codes as search inputs is instructive.  The source is:
 http://help.acclaimip.com/m/acclaimip_help/l/182441-classification-searching-overview
 
@@ -11,3 +13,15 @@ The Acclaim system help pages indicate serious problems with classification sear
 
 > AcclaimIP handles classification in very powerful ways as will be explained in this and other chapters of the Help Manual.
 
+# Potential Solution Direction for PTO Classification Taxonomy Usage
+
+ QNAmarkup Concept for PTO Classification Tagging.  A simple question and answer wizard could be used to help people adding prior art "innovations" to the FirstToDisclose open public database.  The wizard could implement the PTO Classification Tagging system. 
+
+Here is a demo: 
+* http://FirstToDisclose.info/QNAmarkupConcept.html
+
+# Overall Patent Context Background for FirstToDisclose
+
+Initial Project Description Slides: http://FirstToDisclose.info/InitialSlides.html
+
+	
